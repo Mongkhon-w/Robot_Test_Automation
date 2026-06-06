@@ -1,0 +1,17 @@
+1780778854060	geckodriver	INFO	Listening on 127.0.0.1:61254
+1780778857166	mozrunner::runner	INFO	Running command: "C:\\Users\\mongk\\.cache\\selenium\\firefox\\win64\\151.0.3\\firefox.exe" "--marionette" "--remote-debuggin ... 5" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\mongk\\AppData\\Local\\Temp\\rust_mozprofileXsf3bj"
+Dynamically enable window occlusion 0
+1780778857623	Marionette	INFO	Marionette enabled
+1780778857748	Marionette	INFO	Listening on port 55794
+WebDriver BiDi listening on ws://127.0.0.1:61255
+Read port: 55794
+1780778857919	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: LoginRecipes: "Falling back to a synchronous message for: file://."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: file://."
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+1780778861978	Marionette	INFO	Stopped listening on port 55794
+console.error: (new Error("Unable to arm timer, the object has been finalized.", "resource://gre/modules/DeferredTask.sys.mjs", 279))
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 50: TypeError: can't access property "QueryInterface", aWindow.docShell is null
+Dynamically enable window occlusion 1
+JavaScript error: resource://gre/modules/UrlClassifierListManager.sys.mjs, line 465: NS_ERROR_NOT_INITIALIZED: Component returned failure code: 0xc1f30001 (NS_ERROR_NOT_INITIALIZED) [nsIUrlClassifierDBService.getTables]
